@@ -1,0 +1,17 @@
+[
+  {
+    "Marca": "Toyota",
+    "Modelo": "Corolla",
+    "Ano": 2023
+  },
+  {
+    "Marca": "Honda",
+    "Modelo": "Civic",
+    "Ano": 2022
+  },
+  {
+    "Marca": "Chevrolet",
+    "Modelo": "Onix",
+    "Ano": 2024
+  }
+]

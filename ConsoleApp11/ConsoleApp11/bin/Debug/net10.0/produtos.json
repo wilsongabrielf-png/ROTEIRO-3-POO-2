@@ -1,0 +1,22 @@
+[
+  {
+    "Id": 1,
+    "product_name": "Notebook",
+    "product_price": 3500.0,
+    "Estoque": 10,
+    "Fornecedor": "Dell"
+  },
+  {
+    "Id": 2,
+    "product_name": "Mouse",
+    "product_price": 80.0,
+    "Estoque": 50
+  },
+  {
+    "Id": 3,
+    "product_name": "Teclado",
+    "product_price": 150.0,
+    "Estoque": 30,
+    "Fornecedor": "Logitech"
+  }
+]
