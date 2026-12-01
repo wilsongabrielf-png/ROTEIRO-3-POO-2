@@ -1,0 +1,11 @@
+﻿<estoque>
+	<item>
+		<nome>Teclado</nome>
+		<quantidade>5</quantidade>
+	</item>
+
+	<item>
+		<nome>Mouse</nome>
+		<quantidade>10</quantidade>
+	</item>
+</estoque>

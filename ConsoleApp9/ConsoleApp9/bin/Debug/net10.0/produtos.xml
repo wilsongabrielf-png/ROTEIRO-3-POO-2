@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfProduto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Produto>
+    <Nome>Mouse</Nome>
+    <Preco>49.9</Preco>
+  </Produto>
+  <Produto>
+    <Nome>Teclado</Nome>
+    <Preco>89.9</Preco>
+  </Produto>
+  <Produto>
+    <Nome>Monitor</Nome>
+    <Preco>799.9</Preco>
+  </Produto>
+</ArrayOfProduto>
